@@ -1,31 +1,49 @@
 <div align="center">
   <h1>👋 Hello, I'm Nikhil</h1>
-  <h3>FullStack Blockchain Developer</h3>
+  <h3>Software Engineer</h3>
 </div>
+
+## About Me
+
+Hey, I'm Nikhil!  
+I'm a software engineer who loves tinkering with applied AI and distributed systems (Rust is my go‑to). Most of my time goes into open‑source projects where I focus on:
+
+- Making sure models and systems actually *work right*  
+- Squeezing out every bit of performance  
+- Building tools that make life easier for other devs  
+
+Outside of coding, I’m usually exploring new tech, learning something fresh, or just hacking together ideas for fun.
+
 
 ## Tech Stack
 
 ### Frontend Development
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/-Hugging_Face-FFCC00?style=flat-square&logo=huggingface&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+
 
 ### Blockchain Development
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat-square&logo=rust&logoColor=white)
 ![Solana](https://img.shields.io/badge/solana-%236C2DC7.svg?style=flat-square&logo=solana&logoColor=white)
 ![Anchor](https://img.shields.io/badge/Anchor-0077FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzIiIGhlaWdodD0iNzIiIHZpZXdCb3g9IjAgMCA3MiA3MiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIzNiIgY3k9IjM2IiByPSIzNiIgZmlsbD0iI0ZGRiIvPjxwYXRoIGQ9Ik0zNiAxNUM0Ni41MDQgMTUgNTUgMjMuNDk2IDU1IDM0QzU1IDQ0LjUwNCA0Ni41MDQgNTMgMzYgNTNDMjUuNDk2IDUzIDE3IDQ0LjUwNCAxNyAzNEMxNyAyMy40OTYgMjUuNDk2IDE1IDM2IDE1Wk0zNiAxOUMyNy4xNjIgMTkgMjEgMjUuMTYyIDIxIDM0QzIxIDQyLjgzOCAyNy4xNjIgNDkgMzYgNDlDNDUuODM4IDQ5IDUyIDQyLjgzOCA1MiAzNEM1MiAyNS4xNjIgNDUuODM4IDE5IDM2IDE5WiIgZmlsbD0iIzAwN0ZGRiIvPjwvc3ZnPg==)
 
-### Development Tools
-- Foundry
-- OpenZeppelin
-- Wagmi
-- Ethers.js
-- Next js
-- Typescript
-
 ## Featured Projects
+
+## [Tapio](https://github.com/swaploard/tapio)
+Tapio is a RAG (Retrieval Augmented Generation) tool for extracting, processing, and querying information from websites like Migri.fi (Finnish Immigration Service). It provides complete workflow capabilities including web crawling, content parsing, vectorization, and an interactive chatbot interface.
+
+| Problem Solved                         | Pull Request Link                                   |
+|----------------------------------------|-----------------------------------------------------|
+| The changes span three key areas: parsing, chunking, and embeddings. Together, they aim to produce cleaner input data, more context-aware chunks, and stronger semantic representations, all of which are critical for a high-quality RAG system.            | [PR #57](https://github.com/Finntegrate/tapio/pull/57) |
+| Implementing an evaluation harness. Introduces a comprehensive evaluation framework for Tapio’s RAG pipeline, designed to systematically measure and improve retrieval quality, answer correctness, safety, and conversational performance. The goal is to move beyond ad-hoc testing and establish a repeatable, production-grade evaluation setup that provides clear signals on system performance and regression.             | [PR #58](https://github.com/Finntegrate/tapio/pull/58) |
+
 
 ## Solana Staking Platform
 A comprehensive staking platform built on the Solana blockchain, enabling users to stake SOL tokens, earn rewards, and manage staking positions through a modern web interface.
@@ -94,26 +112,6 @@ MARKETPLACE_ADDRESS_SEPOLIA="0xfE11460b8AA1A3Ac5218AEe9C7CE204773CD690C"
 🔗 [Live Demo](https://zk-marketplace.vercel.app/)
 📱 [GitHub Repo](https://github.com/swaploard/Blockchain-bridge/tree/main)
 
-**Contract Features:**
-- Secure escrow system
-- Gas-optimized transactions
-- Multi-token support
-- Emergency pause functionality
----
-
-## Open Source & Protocol Contributions
-
-I actively contribute to open-source blockchain infrastructure and Rust-based distributed systems, with a focus on protocol correctness, performance optimization, and developer tooling.
-
-My contributions typically involve:
-
-* Low-level protocol logic improvements
-* State transition & execution layer enhancements
-* Testing infrastructure & simulation environments
-* zk-proof verification integrations
-* Runtime / VM level optimizations
-* Documentation for complex protocol components
-
 ---
 
 ### Public Contribution Activity
@@ -126,29 +124,6 @@ My contributions typically involve:
 |  Code Reviews         | [https://github.com/search?q=reviewed-by%3Aswaploard&type=pullrequests](https://github.com/search?q=reviewed-by%3Aswaploard&type=pullrequests) |
 
 ---
-
-### Contribution Domains
-
-* Blockchain Execution Engines
-* Zero-Knowledge Proof Systems
-* Actor-based Runtime Architectures
-* Storage & State Management
-* WASM-based Cloud Components
-* Cryptographic Verification Pipelines
-* Developer Experience (DX) Tooling
-
----
-
-### Engineering Focus
-
-My open-source work reflects a strong inclination toward:
-
-* Deterministic system design
-* Fault-tolerant distributed architectures
-* High-performance Rust services
-* Protocol-level testing methodologies
-* Modular runtime composition
-* Secure contract execution environments
 
 ## Connect With Me
 <div align="left">
