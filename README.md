@@ -44,75 +44,19 @@ Tapio is a RAG (Retrieval Augmented Generation) tool for extracting, processing,
 | The changes span three key areas: parsing, chunking, and embeddings. Together, they aim to produce cleaner input data, more context-aware chunks, and stronger semantic representations, all of which are critical for a high-quality RAG system.            | [PR #57](https://github.com/Finntegrate/tapio/pull/57) |
 | Implementing an evaluation harness. Introduces a comprehensive evaluation framework for Tapio’s RAG pipeline, designed to systematically measure and improve retrieval quality, answer correctness, safety, and conversational performance. The goal is to move beyond ad-hoc testing and establish a repeatable, production-grade evaluation setup that provides clear signals on system performance and regression.             | [PR #58](https://github.com/Finntegrate/tapio/pull/58) |
 
+## [Miden](https://github.com/0xMiden/protocol)
 
-## Solana Staking Platform
-A comprehensive staking platform built on the Solana blockchain, enabling users to stake SOL tokens, earn rewards, and manage staking positions through a modern web interface.
-STAKING_PROGRAM_DEVNET=8iVfFoXD5THP7XJKwSDGEyK72Basc983p8fDpzUK9brN
+| Problem Solved                                                                                                                    | Pull Request Link                                                                |
+| --------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Extended NoteTag account targeting to support 32-bit values. Refactored NoteTag construction and length handling to support the full 32-bit account-target space while maintaining compatibility with RoutingParameters constraints. Updated related validation, tests, and documentation.  | [PR #2329](https://github.com/0xMiden/protocol/pull/2329?utm_source=chatgpt.com) |
+| Implemented canonical storage abstractions for P2ID and P2IDE notes. Introduced P2idNoteStorage and P2ideNoteStorage to centralize note storage layouts, encoding, decoding, and validation. Replaced ad-hoc storage parsing and recipient construction with reusable abstractions and shared account ID decoding helpers. | [PR #2389](https://github.com/0xMiden/protocol/pull/2389?utm_source=chatgpt.com) |
 
-**Key Features:**
-- **Multiple Staking Pools** - Support for different staking pools with varying APY rates and terms
-- **Real-time Data** - Indexed blockchain state for instant data queries
-- **Position Management** - Track and manage active staking positions
-- **Reward Tracking** - Monitor pending and claimed rewards
-- **Responsive UI** - Desktop and mobile optimized interface
-- **Wallet Integration** - Support for popular Solana wallets (Phantom, Solflare, etc.)
-- **Exactly-Once Processing** - Guaranteed reliable transaction ingestion with recovery mechanisms
 
-## Tech Stack
-
-### Frontend
-- **Framework**: Next.js 16+ with React 19+
-- **UI Components**: Radix UI
-- **Styling**: TailwindCSS with PostCSS
-- **Web3**: Coral-xyz Anchor SDK, Solana Web3.js
-- **Wallet Adapter**: Solana Wallet Adapter React
-
-### Backend/Indexer
-- **Language**: TypeScript with Node.js
-- **Runtime**: tsx for development
-- **Database**: PostgreSQL with Prisma ORM
-- **Blockchain Interaction**: Coral-xyz Anchor, Solana Web3.js
-- **Logging**: Pino logger
-- **Architecture**: Background job-based with RPC failover and retry mechanisms
-
-### Smart Contracts
-- **Language**: Rust
-- **Framework**: Anchor (Solana program development framework)
-- **SPL Tokens**: Solana Program Library for token operations
-- **Compilation**: Solana BPF (sBPF)
-
-### Build & Tooling
-- **Package Manager**: Yarn/pnpm
-- **Rust Toolchain**: Managed via `rust-toolchain.toml`
-- **Testing**: Mocha + TypeScript, ts-mocha
-- **Code Quality**: Prettier for formatting
-
----
-
-## NFT Marketplace
-A decentralized NFT marketplace enabling users to mint, buy, sell, and trade unique digital assets.
-MARKETPLACE_ADDRESS_SEPOLIA="0xfE11460b8AA1A3Ac5218AEe9C7CE204773CD690C"
-
-**Key Features:**
-- NFT Minting with Metadata Support
-- Buy/Sell NFTs with Multiple Payment Options
-- Advanced Search & Filter System
-- Real-time Price Updates
-- Collection Management
-- Royalty System for Creators
-- Auction Mechanism
-
-**Tech Stack:**
-- Smart Contracts: Solidity, OpenZeppelin (ERC1155)
-- Frontend: React, Next.js, TypeScript, Tailwind CSS
-- Web3 Integration: Wagmi, Ethers.js
-- Testing & Deployment: Foundry
-- IPFS for Metadata Storage
-
-🔗 [Live Demo](https://zk-marketplace.vercel.app/)
-📱 [GitHub Repo](https://github.com/swaploard/Blockchain-bridge/tree/main)
-
----
+## [Octomind](https://github.com/Muvon/octomind)
+| Problem Solved / Contribution                                                                                                                                                                                                                   | Pull Request Link                                                            |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Eliminated duplicated MCP server-status handling by refactoring shared collection and rendering logic used by `/mcp info` and `/mcp full` into reusable functions. Added consistency tests while preserving their distinct tool-detail outputs. | [PR #287](https://github.com/Muvon/octomind/pull/287?utm_source=chatgpt.com) |
+| Improved learning evolution command validation by rejecting missing, empty, or whitespace-only evolution IDs across `show`, `approve`, `reject`, and `rollback`. Centralized usage messaging and added regression tests.                        | [PR #292](https://github.com/Muvon/octomind/pull/292?utm_source=chatgpt.com) |
 
 ### Public Contribution Activity
 
